@@ -10,4 +10,9 @@ public interface PartidoRepository extends MongoRepository<Partido, Integer> {
 
     @Query("{grupo: 'A'}")
     List<Partido> findGrupos();
+    @Query("{fase: 'Semifinal'}")
+    List<Partido> findSemifinales();
+
+    @Query("{$expr:{$gt:['$golesLocal','$golesVisitante']}}")
+    List<Partido> findLocal();
 }

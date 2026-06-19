@@ -19,5 +19,8 @@ public class PartidoService {
     public List<Partido> findGrupos(){
         return this.partidoRepository.findGrupos();
     }
+    public List<Partido> findLocal() {return this.partidoRepository.findLocal();}
+    public List<Partido> findSemifinales() {return this.partidoRepository.findSemifinales();
+    }
 
 }

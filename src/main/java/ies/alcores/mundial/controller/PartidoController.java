@@ -28,5 +28,12 @@ public class PartidoController {
         return ResponseEntity.ok(this.partidoService.findGrupos());
     }
 
-
+    @GetMapping("/semifinales")
+    public ResponseEntity<List<Partido>> getSemifinales() {
+        return ResponseEntity.ok(this.partidoService.findSemifinales());
+    }
+    @GetMapping("/local")
+    public ResponseEntity<List<Partido>> getlocal() {
+        return ResponseEntity.ok(this.partidoService.findLocal());
+    }
 }
